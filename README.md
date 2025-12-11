@@ -1,6 +1,9 @@
 # Enviar email con Next.js, Nodemailer y Brevo
 
-Proyecto Next.js (App Router) que envía correos usando SMTP de Brevo con `nodemailer`. Incluye un formulario simple, notificaciones y una API interna (`POST /api/send-email`) que toma credenciales desde `.env.local`.
+Proyecto Next.js que envía correos usando SMTP de Brevo con `nodemailer`. Incluye un formulario simple, notificaciones y una API interna (`POST /api/send-email`) que toma credenciales desde `.env.local`.
+Este proyecto demuestra cómo enviar correos electrónicos desde una aplicación Next.js usando el servicio SMTP de Brevo, algo que es común en aplicaciones web modernas y que todo desarrollador debe saber implementar.
+
+![Demo](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/refs/heads/master/nextjs-email-brevo-nodemailer.png)
 
 ## Requisitos
 - Node.js 20+
