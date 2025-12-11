@@ -10,6 +10,8 @@
   },
   "dependencies": {
     "next": "16.0.9",
+    "nextjs-toast-notify": "^1.57.0",
+    "nodemailer": "^7.0.11",
     "react": "19.2.1",
     "react-dom": "19.2.1"
   },
